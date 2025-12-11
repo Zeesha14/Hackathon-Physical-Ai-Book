@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Website
 
 This website is built using [Docusaurus 2](https://docusaurus.io/), a modern static website generator.
@@ -31,3 +32,7 @@ $ GIT_USER=<Your GitHub username> USE_SSH=true yarn deploy
 ```
 
 If you are using GitHub pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+=======
+# Hackathon-Physical-Ai-Book
+I have Publish Physical Ai Robotics, and Autonomous System  
+>>>>>>> b8d0e8afa96483ec2b931da60cc98708fd0f2c75
