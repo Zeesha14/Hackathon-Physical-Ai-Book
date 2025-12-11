@@ -1,0 +1,12 @@
+{
+  "name": "physical-ai-book-tests",
+  "version": "1.0.0",
+  "description": "Tests for Physical AI Book code examples",
+  "scripts": {
+    "test:code": "node code-examples/test_runner.js",
+    "test": "npm run test:code"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}

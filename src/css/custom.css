@@ -1,0 +1,187 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-color-primary: #005a8d; /* Robotics blue */
+  --ifm-color-primary-dark: #004266; /* Darker robotics blue */
+  --ifm-color-primary-darker: #003552; /* Even darker robotics blue */
+  --ifm-color-primary-darkest: #00283d; /* Darkest robotics blue */
+  --ifm-color-primary-light: #0072b3; /* Lighter robotics blue */
+  --ifm-color-primary-lighter: #008bdc; /* Even lighter robotics blue */
+  --ifm-color-primary-lightest: #00a3ff; /* Lightest robotics blue */
+  --ifm-code-font-size: 95%;
+
+  /* Robotics-themed secondary colors */
+  --robotics-accent: #00a651; /* Robotics green */
+  --robotics-warning: #ff6b35; /* Robotics orange */
+  --robotics-info: #2a6ebb; /* Robotics info blue */
+}
+
+/* Dark theme overrides */
+html[data-theme='dark'] {
+  --ifm-color-primary: #008bdc;
+  --ifm-color-primary-dark: #0072b3;
+  --ifm-color-primary-darker: #005a8d;
+  --ifm-color-primary-darkest: #004266;
+  --ifm-color-primary-light: #00a3ff;
+  --ifm-color-primary-lighter: #33b6ff;
+  --ifm-color-primary-lightest: #66c9ff;
+}
+
+/* Robotics-themed code blocks */
+.docusaurus-highlight-code-line {
+  background-color: rgba(0, 90, 141, 0.1);
+  display: block;
+  margin: 0 calc(-1 * var(--ifm-pre-padding));
+  padding: 0 var(--ifm-pre-padding);
+}
+
+html[data-theme='dark'] .docusaurus-highlight-code-line {
+  background-color: rgba(0, 139, 220, 0.15);
+}
+
+/* Robotics-themed admonitions */
+.admonition {
+  border-left-width: 4px;
+}
+
+.admonition--note {
+  border-left-color: var(--robotics-info);
+}
+
+.admonition--tip {
+  border-left-color: var(--robotics-accent);
+}
+
+.admonition--caution {
+  border-left-color: var(--robotics-warning);
+}
+
+/* Robotics-themed headers */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+}
+
+/* Robotics-themed buttons */
+.button {
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.button--primary {
+  background-color: var(--ifm-color-primary);
+  border-color: var(--ifm-color-primary);
+}
+
+.button--primary:hover {
+  background-color: var(--ifm-color-primary-light);
+  border-color: var(--ifm-color-primary-light);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Robotics-themed cards for code examples */
+.card {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Robotics-themed sidebar */
+.menu {
+  font-size: 0.9rem;
+}
+
+.menu__list-item-collapsible .menu__link--sublist,
+.menu__list-item-collapsible .menu__link--sublist:visited {
+  color: var(--ifm-color-primary);
+  font-weight: 600;
+}
+
+/* Robotics-themed footer */
+.footer--dark {
+  background-color: var(--ifm-color-primary-darkest);
+}
+
+/* Robotics-themed table styling */
+table {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+th {
+  background-color: rgba(0, 90, 141, 0.1);
+}
+
+html[data-theme='dark'] th {
+  background-color: rgba(0, 139, 220, 0.15);
+}
+
+/* Robotics-themed blockquotes */
+blockquote {
+  border-left: 3px solid var(--ifm-color-primary);
+  background-color: rgba(0, 90, 141, 0.03);
+  padding: 1rem 1.5rem;
+  margin: 1rem 0;
+}
+
+html[data-theme='dark'] blockquote {
+  background-color: rgba(0, 139, 220, 0.05);
+}
+
+/* Robotics-themed links */
+a {
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--ifm-color-primary-light);
+  text-decoration: underline;
+}
+
+/* Custom classes for robotics content */
+.robotics-diagram {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem 0;
+  text-align: center;
+}
+
+.robotics-code-example {
+  background-color: var(--ifm-color-emphasis-100);
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.robotics-note {
+  background-color: rgba(42, 110, 187, 0.1);
+  border-left: 4px solid var(--robotics-info);
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.robotics-warning {
+  background-color: rgba(255, 107, 53, 0.1);
+  border-left: 4px solid var(--robotics-warning);
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.robotics-tip {
+  background-color: rgba(0, 166, 81, 0.1);
+  border-left: 4px solid var(--robotics-accent);
+  padding: 1rem;
+  margin: 1rem 0;
+}

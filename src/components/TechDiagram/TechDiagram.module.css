@@ -1,0 +1,80 @@
+.techDiagram {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: var(--ifm-global-radius);
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.techDiagramHeader {
+  background-color: var(--robotics-info);
+  color: white;
+  padding: 0.5rem 1rem;
+}
+
+.techDiagramTitle {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.techDiagramContent {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 997px) {
+  .techDiagramContent {
+    flex-direction: row;
+  }
+}
+
+.techDiagramVisual {
+  flex: 1;
+  padding: 1rem;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 997px) {
+  .techDiagramVisual {
+    border-right: 1px solid var(--ifm-color-emphasis-300);
+  }
+}
+
+.techDiagramDescription {
+  flex: 1;
+  padding: 1rem;
+  background-color: var(--ifm-color-emphasis-100);
+}
+
+.techDiagramDescription h5 {
+  margin-top: 0;
+  color: var(--robotics-info);
+}
+
+.techDiagramType {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background-color: var(--ifm-color-primary);
+  color: white;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.robotics {
+  background-color: var(--robotics-accent);
+}
+
+.system {
+  background-color: var(--robotics-warning);
+}
+
+.process {
+  background-color: var(--robotics-info);
+}

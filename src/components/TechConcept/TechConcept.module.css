@@ -1,0 +1,62 @@
+.techConcept {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: var(--ifm-global-radius);
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+}
+
+.techConceptHeader {
+  background-color: var(--ifm-color-emphasis-200);
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.level-info .techConceptHeader {
+  background-color: rgba(42, 110, 187, 0.1);
+}
+
+.level-warning .techConceptHeader {
+  background-color: rgba(255, 107, 53, 0.1);
+}
+
+.level-tip .techConceptHeader {
+  background-color: rgba(0, 166, 81, 0.1);
+}
+
+.techConceptTitle {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  flex: 1;
+}
+
+.techConceptToggle {
+  font-size: 0.8rem;
+  margin-left: 1rem;
+  transition: transform 0.2s ease;
+}
+
+.techConceptSummary {
+  padding: 1rem;
+  border-bottom: 1px solid var(--ifm-color-emphasis-300);
+}
+
+.techConceptDetails {
+  padding: 1rem;
+  background-color: var(--ifm-color-emphasis-100);
+}
+
+.techConcept.level-info {
+  border-left: 4px solid var(--robotics-info);
+}
+
+.techConcept.level-warning {
+  border-left: 4px solid var(--robotics-warning);
+}
+
+.techConcept.level-tip {
+  border-left: 4px solid var(--robotics-accent);
+}
