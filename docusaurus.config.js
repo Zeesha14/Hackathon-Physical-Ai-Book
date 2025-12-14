@@ -7,7 +7,7 @@ const darkCodeTheme = require('prism-react-renderer/themes/dracula');
   title: 'Physical AI Book',
   tagline: 'A comprehensive guide to Physical AI, Robotics, and Autonomous Systems',
   url: 'https://your-username.github.io', // Change this to your GitHub Pages URL
-  baseUrl: '/physical-ai-book/', // Change this to match your repository name
+  baseUrl: '/', // Change this to match your repository name
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
   favicon: 'img/favicon.ico',
